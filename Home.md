@@ -1,5 +1,7 @@
 Welcome to the Beyond-AC wiki!
+
 May 2020 – New Horizons
+
 Dereth has seen the harsh side of many disasters and enemies, it’s people always Rising to the occasion. Now the Landscape changes once again. A new land with new people, harkening back to the stories told on old Ispar. A kingdom twice conquered and wiped from Ispar by the Viamontians, thought to have been gone forever in the sands of time. 
 Beyond AC Components
 -New Roulea, A people lost to time, outside of the protection of Asheron and Shrouded on an island infected with unpredictable Magic and Illusion. Thought long dead from the days of Ispar, the magic seeped from their island and Infected Dereth throwing the world into darkness for days. Asheron and the Arcanum have steadied the magic and stabilized the portal of these newcomers. From Tufa the strongest adventurers may visit their home and experience the life of those who have survived through strength of steel and wits without the lifestone’s protection. Now they risk being overrun by the strength their enemies have recently gained. Will the Hero’s of Dereth answer a new call, will they aid these new allies in the fight for survival?
