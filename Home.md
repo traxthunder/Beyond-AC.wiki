@@ -1,5 +1,17 @@
 Welcome to the Beyond-AC wiki!
 
+It is recommended to install this Directly over the patch update from ACE, as that is how it is Designed.
+
+If you wish to Layer your own content over this, You should be mindful of you GUID Assignment and deletes. If you assign you GUID over the <0x7XXXX600> Range; there will be no collision. /createinst XXXX 0x7XXXXXX is how you assign a GUID.
+
+If you wish To only Take parts of this Content three options are recommended. 
+
+1. You Take ALL landblock files and Just the folders for weenies and quests you need as categorized within the Repo
+
+2. You Search the landblocks and take only the ones needed for the content you want.
+
+3. You take the Weenies and Quests from the Folders and Manually do your own GUID's
+
 May 2020 – New Horizons
 
 Dereth has seen the harsh side of many disasters and enemies, it’s people always Rising to the occasion. Now the Landscape changes once again. A new land with new people, harkening back to the stories told on old Ispar. A kingdom twice conquered and wiped from Ispar by the Viamontians, thought to have been gone forever in the sands of time. 
