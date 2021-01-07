@@ -2,6 +2,8 @@ Welcome to the Beyond-AC wiki!
 
 It is recommended to install this Directly over the patch update from ACE, as that is how it is Designed.
 
+I am not responsible for server instability because you choose to use parts of this content without thoroughly checking if they work independently in a stable manner. If you take parts of this and screw up your server, that's your responsibility not mine. 
+
 If you wish to Layer your own content over this, You should be mindful of you GUID Assignment and deletes. If you assign you GUID over the <0x7XXXX600> Range; there will be no collision. /createinst XXXX 0x7XXXXXX is how you assign a GUID.
 
 If you wish To only Take parts of this Content three options are recommended. 
